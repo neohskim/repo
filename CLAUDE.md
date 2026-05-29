@@ -1,5 +1,15 @@
 # CLAUDE.md
 
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Repository Purpose
+
+This repository is a standalone CLAUDE.md behavioral guidelines template. It contains no source code, build system, or tests — the file itself is the deliverable. When starting a new project, copy or merge these guidelines into that project's `CLAUDE.md`.
+
+There are no build, lint, or test commands to run in this repository.
+
+---
+
 Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-specific instructions as needed.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
